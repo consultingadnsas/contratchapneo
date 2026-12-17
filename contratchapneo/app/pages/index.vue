@@ -6,17 +6,9 @@
 
         <heroSecondSection />
 
-        <bankContratSection />
-
         <companySolutions />
 
-        <numberGreen />
-
         <companieSection />
-
-        <ProSection title-head="Les professionnels du droits"/>
-
-        <calcul-tool-section/>
 
         <testimonial-section/>
 

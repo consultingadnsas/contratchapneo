@@ -103,7 +103,8 @@
 </template>
 
 <script lang="ts">
-import { defineComponent, ref } from 'vue';
+import { defineComponent, ref, watch } from 'vue';
+import { useRoute, useRouter } from 'vue-router';
 import Navbar from '../components/navigation/navbar.vue';
 import Footer from '../components/sections/footerSection.vue';
 import faqSection from '../components/sections/faqSection.vue'; 
@@ -146,7 +147,13 @@ export default defineComponent({
             }
         ]);
 
-        const showTunnel = ref(false);
+        const route = useRoute();
+        const router = useRouter();
+        const showTunnel = ref(route.query.rdv === '1');
+
+        watch(() => route.query.rdv, (val) => {
+            showTunnel.value = val === '1';
+        });
 
         const startTunnel = () => {
             showTunnel.value = true;
@@ -155,6 +162,9 @@ export default defineComponent({
 
         const backToHero = () => {
             showTunnel.value = false;
+            if (route.query.rdv) {
+                router.replace({ path: route.path });
+            }
             window.scrollTo({ top: 0, behavior: 'smooth' });
         };
 

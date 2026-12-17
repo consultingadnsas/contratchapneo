@@ -66,7 +66,7 @@ export default {
 .main-section {
     width: 100%;
     position: relative;
-    top: -120px;
+    top: -10px;
     overflow: hidden; /* Sécurité supplémentaire */
 }
 

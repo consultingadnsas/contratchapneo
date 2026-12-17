@@ -408,7 +408,7 @@ export default {
 @media (min-width: 768px) {
   .main-footer {
     padding: 6rem 4rem 3rem 4rem;
-    gap: 4rem;
+    gap: 0.5rem;
   }
 
   .footer-upper {

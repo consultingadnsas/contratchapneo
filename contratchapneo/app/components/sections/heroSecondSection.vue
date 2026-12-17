@@ -42,6 +42,17 @@
                     </div>
                 </div>
 
+                <div class="revision-cta glass-btn" @click="router.push('/diagnostic-juridique')">
+                    <div class="cta-texts">
+                        <p>Diagnostic juridique</p>
+                    </div>
+                    <div class="cta-arrow floating-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+                        </svg>
+                    </div>
+                </div>
+
             </div>
         </div>
         
@@ -53,7 +64,7 @@
                 <stat-cards class="floating-card card-bottom-right"    title="Révision contrat" @click="router.push('/etudeContrat')" />
                 <stat-cards class="floating-card card-bottom-left"   title="Calcul droits" @click="router.push('/lawCalcul')" />
                 
-                <stat-cards class="floating-card card-top-left"  title="Diagnostic juridique" @click="router.push('/diagnostic-juridique')" />
+                <stat-cards class="floating-card card-top-left"  title="Prendre rendez-vous" @click="router.push({ path: '/diagnostic-juridique', query: { rdv: '1' } })" />
                 <stat-cards class="floating-card card-top-right" title="Experts" @click="router.push('/pro')" />
             </div>
         </div>
@@ -282,12 +293,12 @@ export default defineComponent({
 
 /* ── BOUTONS ── */
 .buttons-group {
-    margin-top: 2.5rem;
+    margin-top: 2rem;
     width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1rem;
+    gap: 0.75rem;
     opacity: 0;
     transform: translateY(20px);
     transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
@@ -303,12 +314,12 @@ export default defineComponent({
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1.5rem;
-    padding: 12px 16px 12px 24px;
+    gap: 1.15rem;
+    padding: 10px 14px 10px 21px;
     border-radius: 50px;
     cursor: pointer;
     width: 100%;
-    max-width: 320px;
+    max-width: 300px;
     overflow: hidden; 
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -347,7 +358,8 @@ export default defineComponent({
 .cta-texts p {
     color: #ffffff;
     font-weight: 500;
-    font-size: clamp(0.95rem, 2vw, 1.05rem);
+    font-size: clamp(0.9rem, 1.7vw, 0.98rem);
+    white-space: nowrap;
     margin: 0;
     position: relative;
     z-index: 2;
@@ -359,8 +371,8 @@ export default defineComponent({
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
     border-radius: 50%;
     flex-shrink: 0;
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
@@ -372,7 +384,7 @@ export default defineComponent({
 .main-action:hover .cta-arrow { background: #32f459; color: #080a0f; transform: rotate(45deg); }
 .glass-btn:hover .cta-arrow { background: #ffffff; color: #156ca9; transform: rotate(45deg); }
 
-.floating-arrow svg { width: 18px; height: 18px; }
+.floating-arrow svg { width: 16px; height: 16px; }
 
 /* ── ZONE IMAGE & CARTES ── */
 .pic-wrapper {
