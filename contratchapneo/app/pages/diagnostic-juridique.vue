@@ -10,60 +10,46 @@
                         
                         <div class="hero-content">
                             <h1 class="main-title slide-up-delay">Besoin de<br><span class="hl">conseil</span>?</h1>
-                            <p>Obtenez des conseils et des solutions juridique directement de nos experts du droit.</p>
+                            <p class="hero-subtitle slide-up-delay">
+                                Contactez-nous dès maintenant <span class="free-accent">gratuitement</span>.
+                            </p>
 
-
-                            <div class="action-container slide-up-delay-3">
-                                <div class="revision-cta main-action premium-shadow" role="button" tabindex="0" @click="startTunnel" @keydown.enter="startTunnel">
-                                    <div class="btn-shine"></div>
-                                    <div class="cta-texts">
-                                        <p>Prendre rendez-vous</p>
-                                    </div>
-                                    <div class="cta-arrow floating-arrow">
-                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+                            <div class="direct-numbers-block slide-up-delay-3">
+                                <div class="number-item">
+                                    <span class="number-country">Côte d'Ivoire</span>
+                                    <a href="tel:+2250508884088" class="phone-number-link">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
                                         </svg>
-                                    </div>
+                                        <span>+225 05 08 88 40 88</span>
+                                    </a>
+                                    <a href="https://wa.me/2250508884088" target="_blank" rel="noopener" class="whatsapp-text-link">
+                                        Écrire sur WhatsApp →
+                                    </a>
+                                </div>
+
+                                <div class="number-item">
+                                    <span class="number-country">Bénin</span>
+                                    <a href="tel:+2290157218391" class="phone-number-link">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                                        </svg>
+                                        <span>+229 01 57 21 83 91</span>
+                                    </a>
+                                    <a href="https://wa.me/2290157218391" target="_blank" rel="noopener" class="whatsapp-text-link">
+                                        Écrire sur WhatsApp →
+                                    </a>
                                 </div>
                             </div>
 
-                            <!-- Informations & stats de réassurance -->
-                            <div class="hero-trust-indicators slide-up-delay-3">
-                                <div class="trust-indicator-card">
-                                    <div class="trust-indicator-icon">
-                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
-                                        </svg>
-                                    </div>
-                                    <div class="trust-indicator-content">
-                                        <span class="trust-stat-num">01</span>
-                                        <p class="trust-stat-title">Exposez votre situation</p>
-                                    </div>
-                                </div>
-
-                                <div class="trust-indicator-card">
-                                    <div class="trust-indicator-icon">
-                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                                        </svg>
-                                    </div>
-                                    <div class="trust-indicator-content">
-                                        <span class="trust-stat-num">100%</span>
-                                        <p class="trust-stat-title">Consultation audio ou présentiel sécurisé</p>
-                                    </div>
-                                </div>
-
-                                <div class="trust-indicator-card">
-                                    <div class="trust-indicator-icon">
-                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m6.75 12H9m1.5-12H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
-                                        </svg>
-                                    </div>
-                                    <div class="trust-indicator-content">
-                                        <span class="trust-stat-num">OHADA</span>
-                                        <p class="trust-stat-title">Nos experts sont des spécialistes du droit OHADA</p>
-                                    </div>
-                                </div>
+                            <div class="specific-rdv-block slide-up-delay-3">
+                                <p class="specific-prompt">Un problème spécifique ?</p>
+                                <button type="button" class="discrete-rdv-btn" @click="startTunnel">
+                                    <span>Prendre rendez-vous</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                                    </svg>
+                                </button>
                             </div>
                         </div>
 
@@ -266,7 +252,9 @@ export default defineComponent({
 
 .hero-image {
     display: flex;
-    min-width: 690px;
+    width: 100%;
+    max-width: 540px;
+    min-width: 0;
     object-fit: contain;
     margin-bottom: 110px;
     position: relative;
@@ -554,154 +542,146 @@ export default defineComponent({
     100% { transform: scale(2.2); opacity: 0; }
 }
 
-/* --- BUTTON CTA (Identique à heroSecondSection) --- */
-.action-container {
-    margin-top: 1rem;
-}
-
-.revision-cta {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1.5rem;
-    padding: 12px 16px 12px 24px;
-    border-radius: 50px;
-    cursor: pointer;
-    width: 100%;
-    max-width: 320px;
-    overflow: hidden; 
-    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.main-action {
-    background: linear-gradient(135deg, #156ca9 0%, #0d4670 100%);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.premium-shadow {
-    box-shadow: 0 15px 35px -5px rgba(21, 108, 169, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-}
-
-.revision-cta:hover { transform: translateY(-4px) scale(1.02); }
-.main-action:hover { box-shadow: 0 20px 40px -5px rgba(50, 244, 89, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.3); }
-
-.btn-shine {
-    position: absolute;
-    top: 0; left: -100%; width: 50%; height: 100%;
-    background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0) 100%);
-    transform: skewX(-25deg);
-    animation: sweep 4s infinite 2s; 
-    pointer-events: none;
-}
-
-@keyframes sweep { 0% { left: -100%; } 20% { left: 200%; } 100% { left: 200%; } }
-
-.cta-texts p {
-    color: #ffffff !important;
-    font-weight: 500;
-    font-size: clamp(0.95rem, 2vw, 1.05rem);
+/* --- SOUS-TITRE, NUMÉROS DIRECTS & RENDEZ-VOUS DISCRET --- */
+.hero-subtitle {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #dbeafe !important;
     margin: 0;
-    position: relative;
-    z-index: 2;
 }
 
-.cta-arrow {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    flex-shrink: 0;
-    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+.free-accent {
+    color: #ffffff;
+    font-weight: 700;
+    border-bottom: 2px solid #007fda;
+    padding-bottom: 1px;
 }
 
-.main-action .cta-arrow { background: #ffffff; color: #156ca9; }
-.main-action:hover .cta-arrow { background: #32f459; color: #080a0f; transform: rotate(45deg); }
-
-.floating-arrow svg { width: 18px; height: 18px; }
-
-/* --- INFORMATIONS & STATS DE RÉASSURANCE --- */
-.hero-trust-indicators {
-    display: flex;
-    flex-direction: row;
-    align-items: stretch;
-    gap: 0.85rem;
-    margin-top: 1.8rem;
+.direct-numbers-block {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(max-content, 1fr));
+    gap: 0.9rem;
     width: 100%;
-    max-width: 620px;
+    max-width: 580px;
+    margin-top: 0.75rem;
 }
 
-.trust-indicator-card {
-    flex: 1;
-    min-width: 50%;
+.number-item {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 0.65rem;
-    padding: 0.95rem 1rem;
-    border-radius: 18px;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: none;
-    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
-    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    position: relative;
-    overflow: hidden;
-}
-
-.trust-indicator-card:hover {
-    background: rgba(255, 255, 255, 0.08);
-    border-color: rgba(56, 189, 248, 0.35);
-    transform: translateY(-3px);
-    box-shadow: 0 15px 30px -5px rgba(0, 127, 218, 0.25);
-}
-
-.trust-indicator-card:hover::before {
-    opacity: 1;
-}
-
-.trust-indicator-icon {
-    width: 35px;
-    height: 35px;
-    border-radius: 10px;
-    background: linear-gradient(135deg, rgba(0, 127, 218, 0.2), rgba(56, 189, 248, 0.1));
+    gap: 0.35rem;
+    padding: 0.95rem 1.05rem;
+    min-width: 0;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
     border: 1px solid rgba(56, 189, 248, 0.25);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #38bdf8;
-    flex-shrink: 0;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
 }
 
-.trust-indicator-icon svg {
-    width: 17px;
-    height: 17px;
+.number-item:hover {
+    border-color: rgba(56, 189, 248, 0.55);
+    background: rgba(255, 255, 255, 0.07);
 }
 
-.trust-indicator-content {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-}
-
-.trust-stat-num {
+.number-country {
     font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.6px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: #38bdf8;
-    display: inline-block;
 }
 
-.trust-stat-title {
-    font-size: 0.75rem;
-    color: #f1f5f9 !important;
-    line-height: 1.35;
+.phone-number-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: clamp(0.92rem, 1.15vw, 1.08rem);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.phone-number-link svg {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+}
+
+.phone-number-link:hover {
+    color: #38bdf8;
+}
+
+.phone-number-link:focus-visible,
+.whatsapp-text-link:focus-visible,
+.discrete-rdv-btn:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+}
+
+.whatsapp-text-link {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #94a3b8;
+    text-decoration: none;
+    width: fit-content;
+    margin-top: 0.1rem;
+    transition: color 0.2s ease;
+}
+
+.whatsapp-text-link:hover {
+    color: #4ade80;
+}
+
+.specific-rdv-block {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    width: 100%;
+    max-width: 560px;
+}
+
+.specific-prompt {
     margin: 0;
+    font-size: 0.92rem;
+    color: #94a3b8 !important;
+    font-weight: 400;
+}
+
+.discrete-rdv-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 0.95rem;
+    border-radius: 8px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #e2e8f0;
+    font-size: 0.88rem;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+}
+
+.discrete-rdv-btn svg {
+    transition: transform 0.2s ease;
+}
+
+.discrete-rdv-btn:hover {
+    border-color: #38bdf8;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.08);
+}
+
+.discrete-rdv-btn:hover svg {
+    transform: translateX(3px);
 }
 
 /* ==========================================
@@ -756,23 +736,12 @@ export default defineComponent({
         text-align: center;
     }
 
-    .hero-trust-indicators {
-        justify-content: center;
-        max-width: 480px;
-        margin-top: 1.5rem;
+    .direct-numbers-block {
+        text-align: left;
     }
 
-    .action-container {
-        bottom: 1.5rem;
-        padding: 0 1.5rem;
-        width: 100%;
-        display: flex;
+    .specific-rdv-block {
         justify-content: center;
-    }
-
-    .action-container .revision-cta {
-        width: 100%;
-        max-width: 320px;
     }
 
     .hero-image {
@@ -796,25 +765,31 @@ export default defineComponent({
 }
 
 @media (max-width: 768px) {
-    .hero-trust-indicators {
-        flex-direction: column;
-        width: 100%;
-        max-width: 360px;
-        gap: 0.65rem;
+    .main-title {
+        font-size: clamp(2.4rem, 10vw, 3.4rem);
+        margin-top: 1.5rem;
     }
 
-    .trust-indicator-card {
-        flex-direction: row;
-        align-items: center;
-        gap: 0.85rem;
-        padding: 0.75rem 0.95rem;
-        text-align: left;
+    .hl {
+        font-size: inherit;
+    }
+
+    .direct-numbers-block {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+    }
+
+    .specific-rdv-block {
+        justify-content: center;
+        max-width: 360px;
     }
 
     .hero-image {
-        top: 20px;
-        margin-right: 20px;
-        min-width: 400px;
+        top: 0;
+        margin-right: 0;
+        min-width: 0;
+        width: 100%;
+        max-width: 340px;
     }
 }
 
